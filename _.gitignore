@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Backups and logs
+*.bak
+*.log
+*.after-phase10
+
+# Secrets and local OpenClaw state - never commit
+.env
+openclaw.json
+.openclaw/
+*.pem
+*.key

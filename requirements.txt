@@ -1,0 +1,4 @@
+fastmcp
+# Kaggle notebook only (installed by the notebook itself):
+# vllm
+# pyngrok
